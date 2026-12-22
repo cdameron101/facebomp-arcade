@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FaceBomp - Arcade Edition</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Arcade Header -->
+    <header>
+        <p class="studio-name">BLACK SHEEP STUDIOS</p>
+        <h1>FaceBomp</h1>
+        <p class="subtitle">ARCADE EDITION</p>
+        <p>Click the popping faces to earn points!</p>
+    </header>
+
+    <!-- Game Controls -->
+    <div class="game-controls">
+
+        <!-- Difficulty Selection -->
+        <div class="difficulty-control">
+            <label for="difficulty">Difficulty:</label>
+
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+        </div>
+
+        <!-- Start and Sound Buttons -->
+        <button id="start-button">Start Game</button>
+        <button id="sound-button">Sound: ON</button>
+
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+
+            <div class="stat-box">
+                <h3>Score</h3>
+                <span id="score">0</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>High Score</h3>
+                <span id="high-score">0</span>
+            </div>
+
+            <div class="stat-box">
+                <h3>Time Left</h3>
+                <span id="timer">30</span>
+            </div>
+
+        </div>
+
+        <!-- Countdown Progress Bar -->
+        <div class="timer-track">
+            <div id="timer-bar"></div>
+        </div>
+
+    </div>
+
+    <!-- Final Game Message -->
+    <div id="final-message" aria-live="polite"></div>
+
+    <!-- Game Board -->
+    <div class="game-board">
+
+        <div class="hole">
+            <img src="photo.png" class="face" alt="Face 1">
+        </div>
+
+        <div class="hole">
+            <img src="photo.png" class="face" alt="Face 2">
+        </div>
+
+        <div class="hole">
+            <img src="photo.png" class="face" alt="Face 3">
+        </div>
+
+        <div class="hole">
+            <img src="photo.png" class="face" alt="Face 4">
+        </div>
+
+        <div class="hole">
+            <img src="photo.png" class="face" alt="Face 5">
+        </div>
+
+        <div class="hole">
+            <img src="photo.png" class="face" alt="Face 6">
+        </div>
+
+    </div>
+
+    <!-- Game Instructions -->
+    <div class="instructions">
+        <h2>How to Play</h2>
+        <p>Select your difficulty and press Start Game.</p>
+        <p>Click the Black Sheep before it disappears.</p>
+        <p>Beat your high score before time runs out!</p>
+    </div>
+
+    <!-- Studio Footer -->
+    <footer>
+        <p>Developed by Christopher Dameron</p>
+        <p>Black Sheep Studios | FaceBomp 2.0</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
